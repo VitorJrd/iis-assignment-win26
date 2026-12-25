@@ -9,3 +9,9 @@ Assignment 2: 1.9/3
 - Incomplete or no model of kitchen
 - Fixed base does not support complete model of kitchen
 - No explicit triggered step mentioned in part 1.
+
+Assignment 3: 2.8/3 
+
+- E5 proof is not satisfactory, not formal enough.
+- E4, hasPart Vs hasComponent
+- Warnings: SDT Vs Logic is only of practical matter. Logic can support subsymbolic computation.
